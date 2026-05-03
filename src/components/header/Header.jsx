@@ -288,10 +288,7 @@ export default function Header() {
           Proyectos Actualmente  en producción
         </h2>
         <div className="container-visita">
-  <a href="https://ferrofasil.com/" target="_blank" className="link-visita">
-    <i className="fa-solid fa-arrow-pointer icon-animation"></i>
-    <span className="text-visita">Haz clic para visualizar la web</span>
-  </a>
+
 </div>
         <div className="gallery-images">
           <div className="gallery-item">
