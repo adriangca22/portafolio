@@ -1000,3 +1000,55 @@
     transform: translateX(-50%);
   }
 }
+.container-visita {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  margin: 25px 0;
+}
+
+.link-visita {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: white;
+  text-decoration: none;
+  font-family: 'Inter', sans-serif;
+  font-weight: 700; /* Bold fuerte pero legible */
+  font-size: 1.1rem;
+  
+  /* Quitamos uppercase, usamos capitalize o texto normal */
+  text-transform: capitalize; 
+  
+  /* Animación de parpadeo de brillo */
+  animation: glow-pulse 2s infinite ease-in-out;
+  
+  padding: 10px 20px;
+  transition: all 0.3s ease;
+}
+
+.link-visita:hover {
+  color: #60a5fa;
+  transform: scale(1.02); /* Un pequeño zoom al pasar el mouse */
+}
+
+.icon-animation {
+  font-size: 1.3rem;
+}
+
+/* KEYFRAMES: Parpadeo de brillo (Glow Pulse) */
+@keyframes glow-pulse {
+  0% {
+    text-shadow: 0 0 5px rgba(255, 255, 255, 0.2);
+    opacity: 0.8;
+  }
+  50% {
+    text-shadow: 0 0 20px rgba(255, 255, 255, 0.9), 0 0 30px rgba(96, 165, 250, 0.5);
+    opacity: 1;
+  }
+  100% {
+    text-shadow: 0 0 5px rgba(255, 255, 255, 0.2);
+    opacity: 0.8;
+  }
+}

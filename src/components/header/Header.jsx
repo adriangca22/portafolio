@@ -42,8 +42,10 @@ import image32 from "../../assets/img/bili.jpg";
 import image33 from "../../assets/img/emoji.png";
 import image34 from "../../assets/img/p1.jpg";
 import image35 from "../../assets/img/p2.jpg";
-import image36 from "../../assets/img/p3.jpg";
+import image36 from "../../assets/img/ferro.jpg";
 import image37 from "../../assets/img/p4.jpg";
+import image38 from "../../assets/img/glow.jpg";
+import image39 from "../../assets/img/usa.jpg";
 
 
 
@@ -285,10 +287,16 @@ export default function Header() {
         <h2 id="galeria" className="gal-tit">
           Proyectos Actualmente  en producción
         </h2>
+        <div className="container-visita">
+  <a href="https://ferrofasil.com/" target="_blank" className="link-visita">
+    <i className="fa-solid fa-arrow-pointer icon-animation"></i>
+    <span className="text-visita">Haz clic para visualizar la web</span>
+  </a>
+</div>
         <div className="gallery-images">
           <div className="gallery-item">
             <a
-              href="https://ekoevent.com/?srsltid=AfmBOoqRp9Gb60qcHRhXfKvNKvPy3lwoKuDvpU0cGNvhutQO0ICEGvh9"
+              href="https://ferrofasil.com/"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -296,7 +304,7 @@ export default function Header() {
             </a>
             <div className="image-info">
               <h3 className="image-title">
-              EkoEvent es una página web de comercio electrónico dedicada a la venta de productos ecológicos.
+             FerroFasil es una empresa dedicada a la comercialización de productos de ferretería, construcción y hogar.
               </h3>
               <p className="image-description">
                 #Wordpress #Elememtor #css #JavaScript
@@ -322,7 +330,7 @@ export default function Header() {
 
           <div className="gallery-item">
             <a
-              href="https://burocraciacero.com/como-funciona"
+              href="https://burocraciacero.com/"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -335,6 +343,37 @@ export default function Header() {
               <p className="image-description">#html #Sass #css #JavaScript #jsx #Framer</p>
             </div>
           </div>
+          <div className="gallery-item">
+            <a
+              href="https://glowfashionmodels.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <img src={image38} alt="Imagen 2" />
+            </a>
+            <div className="image-info">
+              <h3 className="image-title">
+                GlowFashion Model es una agencia y plataforma enfocada en la gestión de talento, modelaje y marketing visual..{" "}
+              </h3>
+              <p className="image-description">#html #Sass #css #JavaScript #jsx #Framer</p>
+            </div>
+          </div>
+          <div className="gallery-item">
+            <a
+              href="https://www.fulluniwell.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <img src={image39} alt="Imagen 2" />
+            </a>
+            <div className="image-info">
+              <h3 className="image-title">
+              Full Uniwell en el sector de la construcción en Estados Unidos es una empresa especializada en la gestión de suministros, logística y servicios de infraestructura..{" "}
+              </h3>
+              <p className="image-description">#html #Sass #css #JavaScript #jsx #Framer</p>
+            </div>
+          </div>
+
           <div className="gallery-item">
             <a
               href="https://futureboyorgirl.com/?srsltid=AfmBOood2aSh6g4Qik6MStUBJoIeDFEkbAZhqlUARRK4WS91sJd-7sHR#"
