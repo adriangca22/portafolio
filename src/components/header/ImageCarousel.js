@@ -21,7 +21,7 @@ import image15 from "../../assets/img/papu.png";
 
 const Carousel = () => {
   const [activeIndex, setActiveIndex] = useState(0);
-  const [delay, setDelay] = useState(4000);
+  const [delay, setDelay] = useState(6000);
   const [isPlaying, setIsPlaying] = useState(true);
 
   const slides = [
@@ -70,7 +70,16 @@ const Carousel = () => {
               className={`carousel-item ${index === activeIndex ? 'active-slide' : ''}`} 
               key={index}
             >
-              <img className="carousel-image" src={slide.image} alt={slide.alt} />
+              <img 
+                className="carousel-image" 
+                src={slide.image} 
+                alt={slide.alt}
+                style={{ 
+                  width: '100%', 
+                  height: '100%', 
+                  objectFit: 'cover'
+                }}
+              />
             </div>
           ))}
         </div>

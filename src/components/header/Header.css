@@ -1053,3 +1053,54 @@
     opacity: 0.8;
   }
 }
+/* Al final de tu archivo CSS, agrega esto: */
+.carousel {
+  width: 100%;
+  height: auto;
+  background: #000; /* Fondo negro por si la imagen no cubre */
+}
+
+.carousel-image {
+  width: 100%;
+  height: auto;
+  min-height: 300px;
+  object-fit: cover; /* ← La clave está aquí */
+  object-position: center center; /* Centra la imagen */
+}
+.carousel-image {
+  object-fit: scale-down; /* ← Esto es el problema */
+}
+/* Efecto Zoom Out para que la imagen se vea más lejana */
+.carousel-item {
+  overflow: hidden; /* Importante para el efecto */
+}
+
+.carousel-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scale(0.85); /* Reduce la imagen al 85% - se ve más lejana */
+  transition: transform 0.5s ease-in-out;
+}
+
+/* Al pasar el mouse vuelve a su tamaño normal */
+.carousel-item:hover .carousel-image {
+  transform: scale(0.9);
+}
+
+/* Efecto de zoom lento mientras está activo */
+.carousel-item.active-slide .carousel-image {
+  animation: slowZoom 8s ease-in-out infinite;
+}
+
+@keyframes slowZoom {
+  0% {
+    transform: scale(0.85);
+  }
+  50% {
+    transform: scale(0.95);
+  }
+  100% {
+    transform: scale(0.85);
+  }
+}
